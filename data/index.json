@@ -1,0 +1,43 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-recraft-v4-1-prompts",
+  "model_slug": "recraft",
+  "official_model_name": "Recraft V4.1 Flash",
+  "official_maker": "Recraft",
+  "canonical_url": "https://plykit.ai/recraft",
+  "modes": [
+    "text_to_image"
+  ],
+  "credit_summary_en": "Listed from 20 credits per generation. Check the live workspace quote before submitting. Charges for individual sizes have not been independently verified.",
+  "prompt_count": 4,
+  "prompts": [
+    {
+      "id": "rc-cycle",
+      "title_en": "Flat illustration",
+      "title_zh": "扁平插画",
+      "mode": "quick-start",
+      "file": "prompts/rc-cycle.md"
+    },
+    {
+      "id": "rc-citrus",
+      "title_en": "Brand poster",
+      "title_zh": "品牌海报",
+      "mode": "quick-start",
+      "file": "prompts/rc-citrus.md"
+    },
+    {
+      "id": "rc-filter",
+      "title_en": "Editorial metaphor",
+      "title_zh": "编辑视觉隐喻",
+      "mode": "quick-start",
+      "file": "prompts/rc-filter.md"
+    },
+    {
+      "id": "rc-bookbird",
+      "title_en": "Icon concept",
+      "title_zh": "图标概念",
+      "mode": "quick-start",
+      "file": "prompts/rc-bookbird.md"
+    }
+  ]
+}
